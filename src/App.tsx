@@ -2,110 +2,47 @@ import { useState } from "react";
 import "./App.css";
 
 function App() {
-  const [count, setCount] = useState(0);
-
+  const [helpStatus, setHelpStatus] = useState<
+    "NOTSELECTED" | "ACCEPTED" | "DENIED"
+  >("NOTSELECTED");
   return (
     <>
-      <section id="center">
-        <div className="hero">
-          <img
-            src={
-              "https://i.pinimg.com/736x/ef/aa/85/efaa85262c2979c0bce49d0dc643d49e.jpg"
-            }
-            className="base"
-            width="170"
-            height="179"
-            alt=""
-          />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
-
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
+      <h1>Kan du hjelpe nissen?</h1>
+      <p>
+        Med et uhell lukket Nissen døra til sitt hemmelige hvelv mens alvene
+        jobbet med hvelvrenovasjoner. Nå er alle alvene låst i nne i hvelvet, og
+        uten alvene kan ikke julenissen lage alle gavene til juleaften. Uten
+        gaver til barna blir det ikke noe jul! Vil du hjelpe nissen?
+      </p>
+      <button onClick={() => setHelpStatus("ACCEPTED")}>Ja</button>
+      <button onClick={() => setHelpStatus("DENIED")}>Nei</button>
+      <AcceptanceStatus status={helpStatus} />
     </>
   );
+}
+
+function AcceptanceStatus({
+  status,
+}: {
+  status: "NOTSELECTED" | "ACCEPTED" | "DENIED";
+}) {
+  if (status == "ACCEPTED") {
+    return (
+      <p>
+        Jippi! Nissen er trøtt etter en lang og sørgefull dag. Mer instrukser
+        kommer i morgen. Alvene er vel ikke så bortskjemte at et de trenger vann
+        og mat hver dag?
+      </p>
+    );
+  }
+  if (status == "DENIED") {
+    return (
+      <p>
+        Nissen oppfordrer deg sterkt til å si ja. Du vil vel ikke skuffe alle
+        barna?
+      </p>
+    );
+  }
 }
 
 export default App;
