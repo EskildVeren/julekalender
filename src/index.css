@@ -36,8 +36,7 @@
   flex-direction: column;
   box-sizing: border-box;
   gap: 1em;
-  justify-content: center;
-  padding-bottom: 10em;
+  padding-top: 3em;
 }
 
 body {
