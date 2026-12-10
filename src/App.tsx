@@ -10,9 +10,11 @@ function App() {
       <h1>Kan du hjelpe nissen?</h1>
       <p>
         Med et uhell lukket Nissen døra til sitt hemmelige hvelv mens alvene
-        jobbet med hvelv-renovasjoner. Nå er alle alvene låst i nne i hvelvet,
-        og uten alvene kan ikke julenissen lage alle gavene til juleaften. Uten
-        gaver til barna blir det ikke noe jul! Vil du hjelpe nissen?
+        jobbet med hvelv-renovasjoner. Nå er alle alvene låst inne i hvelvet.
+        Hvelvet har en kodelås, men nissen har glemt koden. Uten alvene kan ikke
+        julenissen lage alle gavene til juleaften og uten gaver til barna blir
+        det ikke noe jul! Kan du hjelpe nissen finne koden til hvelvet og redde
+        julen?
       </p>
       <button onClick={() => setHelpStatus("ACCEPTED")}>Ja</button>
       <button onClick={() => setHelpStatus("DENIED")}>Nei</button>
