@@ -5,17 +5,22 @@ export default function Day12() {
   const [text, setText] = useState("");
   const code = "alvinator_3000";
   const onsSubmit = () => {
-    if (text == code) {
+    if (text.toLowerCase() == code.toLowerCase()) {
       setSolved(true);
     }
   };
 
   return (
     <>
-      <h1>Dag 12</h1>
-      <h2>Inn is nissens hvelv</h2>
-      <p>Nissen har fundert lenge på hvordan han kan løse alvekrisen.</p>
-      <p>Kan du hjelpe nissen finne lappen med koden til hvelvet?</p>
+      <h2>Dag 12: Hvor komme alver fra?</h2>
+      <p>
+        Nissen har fundert lenge på hvordan han kan løse alvekrisen. Etter mange
+        år på Nordpolen har nissen glemt hvordan alvene kom til. Du prøver å
+        fortelle han om blomsten og bien, men det vil han ikke ha noe av. Dette
+        var ikke det han lærte når han gikk på nisseskolen. Læreren hans var
+        glad i å skrive notiser på lapper, og veldig glad i tallet 12
+      </p>
+      <p>Kan du hjelpe nissen finne ut hvordan man lager alver?</p>
       <label>
         Hemmelig kode
         <input
@@ -35,13 +40,12 @@ export default function Day12() {
 function SolvedText() {
   return (
     <>
-      <p>Dere hører et klikk og hvelvet går opp. Koden var riktig!</p>
+      <p>Julenissen hopper opp og roper EUREKA!</p>
       <p>
-        Dere titter inn i hvelvet. Der ligger mange alver på gulvet. Oi sier
-        nissen. Han priker borti en med en pinne. Ingen reaksjon. Ikke en
-        bevegelse, ikke en lyd. Alvene hadde gått tom for oksygen i løpet av
-        natten. Uten alvene har ikke nissen nok arbeidskraft til å lage alle
-        gavene til jul. Hva skal nissen gjøre nå?
+        Han frinner fram en støvete brun bok. Støvet blåses av i en sky som flyr
+        utover rommet. Han blar til en side i boka der det står om AVLINATOR
+        3000, herfra aalvinatoren. Nissen ber deg komme tilbake i morgen så han
+        får tid til å sette opp maskinen
       </p>
     </>
   );
