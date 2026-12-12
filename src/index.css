@@ -1,8 +1,6 @@
 :root {
-  --text: black;
-  --text-h: white;
+  --text: white;
   --border: #e5e4e7;
-  --accent: #aa3bff;
   --accent-border: rgba(170, 59, 255, 0.5);
   --social-bg: rgba(244, 243, 236, 0.5);
   --shadow:
@@ -15,7 +13,7 @@
   font: 18px/145% var(--sans);
   letter-spacing: 0.18px;
   color: var(--text);
-  background: rgb(255, 142, 122);
+  background: rgb(192, 36, 9);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
