@@ -34,27 +34,22 @@
   flex-direction: column;
   box-sizing: border-box;
   padding-top: 3em;
+  padding-left: 2em;
+  padding-right: 2em;
 }
 
 body {
   margin: 0;
 }
 
-h2 {
+h1 {
   font-family: "Mountains of Christmas", serif;
   font-weight: 700;
   font-style: normal;
+  margin-bottom: 0;
 }
 
 h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
-  }
-}
-h2 {
   font-size: 24px;
   line-height: 118%;
   letter-spacing: -0.24px;
@@ -65,6 +60,12 @@ h2 {
 
 p, label {
   font-family: "Special Elite", system-ui;
-  font-weight: 400;
-  font-style: normal;
+}
+
+label {
+  text-transform: capitalize;
+}
+
+footer {
+  padding-left: 5em;
 }
