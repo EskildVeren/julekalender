@@ -3,9 +3,9 @@ import { createRoot } from "react-dom/client";
 import "./index.css";
 import "./App.css";
 import Day from "./components/Day.tsx";
-import { day13 } from "./days/day13.ts";
+import { day14 } from "./days/day14.ts";
 
-const currentDay = day13;
+const currentDay = day14;
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
