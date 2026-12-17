@@ -2,13 +2,13 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
 import "./App.css";
-import Day from "./components/Day.tsx";
-import { day15 } from "./days/day15.ts";
+import Day16 from "./components/Day16.tsx";
 
-const currentDay = day15;
+//const currentDay = day15;
+//<Day data={currentDay} />;
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    <Day data={currentDay} />
+    <Day16 />
   </StrictMode>,
 );
