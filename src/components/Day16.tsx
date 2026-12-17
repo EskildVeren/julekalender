@@ -12,7 +12,7 @@ export default function Day16() {
 
   return (
     <>
-      <h2>Dag 16: Smøre maskineriet</h2>
+      <h1>Dag 16: Smøre maskineriet</h1>
       <p>
         Maskineriet er for rustent og støvete til å gå. Nissen trenger en
         løsning så snart som mulig for å lage alle gavene før juleaften. Enten
