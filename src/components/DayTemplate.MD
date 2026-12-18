@@ -12,7 +12,7 @@ export default function Day16() {
 
   return (
     <>
-      <h1>Dag XX: KALENDERTITTEL</h1>
+      <h1>Dag XX - KALENDERTITTEL</h1>
       <p>KALENDERHISTORIE</p>
       <p>KALENDERSPØRSMÅL</p>
       <label>
