@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-export default function Day16() {
+export default function 1Day16() {
   const [solved, setSolved] = useState(false);
   const [text, setText] = useState("");
   const code = KODEORD;
@@ -26,7 +26,7 @@ export default function Day16() {
       </label>
 
       <button onClick={onsSubmit}>SVARKNAPPTEKST</button>
-      {solved ? <SolvedText /> : " "}
+      {solved ? <SolvedText /> : ""}
     </>
   );
 }
