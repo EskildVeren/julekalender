@@ -27,6 +27,7 @@ export default function 1Day16() {
 
       <button onClick={onsSubmit}>SVARKNAPPTEKST</button>
       {solved ? <SolvedText /> : ""}
+      <footer></footer>
     </>
   );
 }

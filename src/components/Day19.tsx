@@ -42,6 +42,7 @@ export default function Day19() {
 
       <button onClick={onsSubmit}>Rop kalleord</button>
       {solved ? <SolvedText /> : ""}
+      <footer></footer>
     </>
   );
 }

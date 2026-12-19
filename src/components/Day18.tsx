@@ -38,6 +38,7 @@ export default function Day18() {
 
       <button onClick={onsSubmit}>Send sekkekode</button>
       {solved ? <SolvedText /> : ""}
+      <footer></footer>
     </>
   );
 }
